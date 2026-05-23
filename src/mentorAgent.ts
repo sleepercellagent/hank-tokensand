@@ -24,7 +24,7 @@ const SELF_EXPLAIN_PREFIXES = [
 const NIMBLE_KEYWORDS      = ['nimble', 'nimbleway', 'nimble api', 'nimble search', 'nimble extract', 'web scrape', 'web search', 'scraping', 'extract url', 'crawl'];
 const CLICKHOUSE_KEYWORDS  = ['clickhouse', 'click house', '@clickhouse/client', 'clickhouse client', 'analytics', 'database', 'sql', 'insert row', 'query data'];
 const SENSO_KEYWORDS       = ['senso', 'senso.ai', 'knowledge base', 'kb', 'cited.md', 'content generation', 'senso api', 'kb_node'];
-const TOOLS_KEYWORDS       = ['what tools', 'which tools', 'what are you using', 'your stack', 'your tools', 'hank tools', 'sponsor stack', 'what sponsor', 'you use', 'how are you built', 'how are you integrated', 'your integrations', 'how do you work'];
+const TOOLS_KEYWORDS       = ['what tools', 'which tools', 'what are you using', 'your stack', 'your tools', 'hank tools', 'sponsor stack', 'what sponsor', 'how are you built', 'how are you integrated', 'your integrations'];
 
 // ── Detectors ─────────────────────────────────────────────────────────────────
 

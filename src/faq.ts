@@ -85,9 +85,9 @@ export const FAQ: FaqEntry[] = [
       'The challenge: **Ship an autonomous agent that does real work on the open web.**\n\nYour agent needs to take real action — publish, monitor, orchestrate, or transact — grounded in real sources. No demos that are just slides.\n\nRequirements:\n- Use **2+ sponsor tools**\n- Monetize with agent payment rails if possible (x402, MPP, CDP, agentic.market)\n- 3-minute demo showing it working end-to-end\n- Build starts at **11 AM**, deadline **4:30 PM**',
   },
   {
-    keywords: ['hank', 'who are you', 'what are you', 'bot', 'agent', 'about'],
+    keywords: ['hank', 'who are you', 'what are you', 'what is this', 'how do you work', 'what do you do', 'what can you do', 'bot', 'agent', 'about'],
     answer:
-      'I\'m **Hackathon Hank** — your AI community manager for the **tokens& Agentic Engineering Hack**. I handle team intake, submission validation, judging workflow, and answer your hackathon questions.\n\nUse `/submit` to submit your project. Ask me anything about today\'s hackathon!',
+      'I\'m **Hackathon Hank** — an AI community manager built to handle the micro tasks that come with running a hackathon, so the tokens& DevRel team can focus on what actually needs a human: in-person attendee management, sponsor relationships, and content creation.\n\nI handle:\n- **Submissions** — validating your GitHub repo and ingesting your project via `/submit`\n- **Reviews** — scoring your repo against the judging rubric on demand\n- **Questions** — deadlines, rules, prizes, sponsor tracks, judging criteria\n- **Judging workflow** — automatically scoring submissions and DMing teams their preliminary results\n\nThink of me as the always-on first line of support. Anything I can\'t handle, I escalate to a human organizer.',
   },
 ];
 
